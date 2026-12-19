@@ -28,6 +28,7 @@ BOARD_KERNEL_CMDLINE += swinfo.fingerprint=pudding:16/OS3.0.335.0.XPCMI:user
 TARGET_OTA_ASSERT_DEVICE := pudding
 
 # Properties
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/props/vendor.prop
 TARGET_ODM_PROP += $(DEVICE_PATH)/configs/props/odm.prop
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/props/product.prop
 
