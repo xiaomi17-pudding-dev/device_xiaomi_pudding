@@ -7,6 +7,10 @@ DEVICE_PATH := device/xiaomi/pudding
 
 # Kernel
 KERNEL_PREBUILT_DIR := device/xiaomi/pudding-kernel
+TARGET_NO_KERNEL_OVERRIDE := false
+TARGET_KERNEL_VERSION := 6.12
+TARGET_KERNEL_SOURCE := common
+TARGET_KERNEL_PLATFORM_TARGET := kernel_aarch64
 
 # Inherit from sm8850-common
 include device/xiaomi/sm8850-common/BoardConfigCommon.mk

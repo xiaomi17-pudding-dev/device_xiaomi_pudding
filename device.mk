@@ -9,9 +9,7 @@ $(call inherit-product, device/xiaomi/sm8850-common/common.mk)
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/pudding/pudding-vendor.mk)
 
-# Prebuilt Kernel
-PRODUCT_COPY_FILES += \
-    device/xiaomi/pudding-kernel/kernel:kernel
+# GKI is built by the LineageOS Kleaf kernel target configured in BoardConfig.mk.
 $(call inherit-product-if-exists, device/xiaomi/pudding-kernel/pudding-kernel.mk)
 
 # Camera
