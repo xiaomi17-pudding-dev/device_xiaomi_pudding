@@ -42,8 +42,7 @@ PRODUCT_PACKAGES += \
     SettingsProviderResPudding \
     SettingsResPudding \
     SystemUIResPudding \
-    WifiResPudding \
-    XiaomiPartsResPudding
+    WifiResPudding
 
 # Vibrator
 PRODUCT_PACKAGES += \
