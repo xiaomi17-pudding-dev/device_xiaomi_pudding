@@ -21,6 +21,19 @@
     <integer name="config_screenBrightnessSettingMinimum">5</integer>
     <integer name="config_shutdownBatteryTemperature">580</integer>
 
+    <!-- PinnerService files from the stock FrameworksResTarget_Vendor overlay. Keep the core
+         framework and graphics libraries resident in memory to reduce page faults during
+         app launches and UI rendering. The stock QPerformance/UxPerformance boot images are
+         not shipped by PixelOS/LineageOS, so only pin files that exist in our build. -->
+    <string-array name="config_defaultPinnerServiceFiles" translatable="false">
+        <item>/system/framework/framework.jar</item>
+        <item>/system/framework/services.jar</item>
+        <item>/apex/com.android.media/javalib/updatable-media.jar</item>
+        <item>/system/lib64/libhwui.so</item>
+        <item>/vendor/lib64/libllvm-qgl.so</item>
+        <item>/vendor/lib64/libllvm-glnext.so</item>
+    </string-array>
+
     <!-- Brightness slider range: the lowest point of the stock brightness-nits map (1 nit) up
          to full brightness. The integer settings above map 5/255 to ~20 nits. -->
     <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.000366256</item>
