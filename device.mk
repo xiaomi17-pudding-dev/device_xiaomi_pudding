@@ -18,6 +18,9 @@ $(call inherit-product-if-exists, device/xiaomi/miuicamera-pudding/miuicamera.mk
 # Dolby
 $(call inherit-product-if-exists, hardware/hellodolby/hellodolby.mk)
 
+# Optional features (XiaomiParts, charging control, PowerShare and overlays)
+$(call inherit-product-if-exists, device/xiaomi/pudding-optional/optional.mk)
+
 # Display
 PRODUCT_PACKAGES += \
     display_id_4630946555188253075.xml \
