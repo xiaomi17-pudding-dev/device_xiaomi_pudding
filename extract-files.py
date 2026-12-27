@@ -48,8 +48,8 @@ def blob_fixup_miface_weak_nonsecure(
         (0x4C100, '5a654139', 'fa031f2a'),
         # authenticate_impl: ldrb w19, [x9, #0x59] -> mov w19, wzr
         (0x4C818, '33654139', 'f3031f2a'),
-        # getSensorProps: ldrb w10, [sp, #4] (sensorStrength) -> mov w10, #1 (WEAK)
-        (0x75F44, 'ea134039', '2a008052'),
+        # OS4 moves getSensorProps; ldrb w10, [sp, #4] (sensorStrength) -> mov w10, #1 (WEAK)
+        (0x75EF4, 'ea134039', '2a008052'),
     ]
     with open(file_path, 'rb+') as f:
         data = bytearray(f.read())

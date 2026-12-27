@@ -26,7 +26,7 @@ TARGET_SCREEN_DENSITY := 520
 
 # Kernel
 # swinfo.fingerprint is required for stock vendor camera/sensor components to verify build fingerprint
-BOARD_KERNEL_CMDLINE += swinfo.fingerprint=pudding:16/OS3.0.335.0.XPCMI:user
+BOARD_KERNEL_CMDLINE += swinfo.fingerprint=pudding:16/OS4.0.4.0.XPCMI:user
 
 # OTA
 TARGET_OTA_ASSERT_DEVICE := pudding

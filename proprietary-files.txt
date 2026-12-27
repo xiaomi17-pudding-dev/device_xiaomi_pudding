@@ -1,5 +1,5 @@
 # All proprietary files from this list, unless pinned and noted otherwise, are from the
-# Xiaomi 17 (pudding) HyperOS OS3.0.335.0.XPCEUXM (EEA) fastboot ROM.
+# Xiaomi 17 (pudding) HyperOS OS4.0.4.0.XPCEUXM (EEA) fastboot ROM.
 
 # Audio
 odm/bin/hw/dvs-aidl-service
@@ -844,6 +844,7 @@ odm/lib64/camera/components/com.mi.node.fd.so
 odm/lib64/camera/components/com.mi.node.mimovie.so
 odm/lib64/camera/components/com.mi.node.mioisverify.so
 odm/lib64/camera/components/com.mi.node.videonight.so
+odm/lib64/camera/components/com.mi.node.videowatermark.so
 odm/lib64/camera/components/com.qti.eisv2.so
 odm/lib64/camera/components/com.qti.eisv3.so
 odm/lib64/camera/components/com.qti.hvx.addconstant.so
@@ -1023,7 +1024,9 @@ odm/lib64/camera/plugins/com.xiaomi.plugin.supermoon.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.swflip.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.swjpegencode.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.videofilter.so
+odm/lib64/camera/plugins/com.xiaomi.plugin.videowatermark.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.watermark.so
+odm/lib64/camera/plugins/com.xiaomi.plugin.watermarkV2.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.yuv2Heic.so
 odm/lib64/camera/plugins/com.xiaomi.plugin.yuvresize.so
 odm/lib64/camera/preloadplugins/com.xiaomi.plugin.asd.so
@@ -1400,6 +1403,7 @@ odm/lib64/libois_channel_stub.so
 odm/lib64/liboischannel.so
 odm/lib64/libopencv.so
 odm/lib64/libopencv3a.so
+odm/lib64/libpendant_wrapper.so;DISABLE_CHECKELF
 odm/lib64/libportrait_repair_qnn.so
 odm/lib64/libpostprocinfo.so
 odm/lib64/libqfdservice.so
@@ -1440,6 +1444,8 @@ odm/lib64/vendor.xiaomi.hardware.postprocservice-V1-impl.so;DISABLE_DEPS;REQUIRE
 odm/lib64/vendor.xiaomi.hardware.postprocservice-V1-ndk.so
 
 # Camera algorithm libraries
+# Required by the OS4 HEIF and JPEG-R aggregation plugins.
+odm/lib64/libopbeanmsg.so
 odm/lib64/libhdr_stub.so
 odm/lib64/libhybrid.so
 odm/lib64/libiccprofile.so
@@ -1527,7 +1533,7 @@ product/etc/displayconfig/display_id_4630947230830355603.xml:vendor/etc/displayc
 # eSIM
 mi_ext/product/etc/default-permissions/EuiccGoogle-default-permissions-google.xml:product/etc/default-permissions/EuiccGoogle-default-permissions-google.xml
 mi_ext/product/etc/permissions/EuiccGoogle-permissions.xml:product/etc/permissions/EuiccGoogle-permissions.xml
-mi_ext/product/priv-app/EuiccGoogle/EuiccGoogle.apk:product/priv-app/EuiccGoogle/EuiccGoogle.apk;EXTRACT_ONLY;FILEGROUP=EuiccGoogle_apk
+mi_ext/product/priv-app/EuiccGoogle_arm64/EuiccGoogle_arm64.apk:product/priv-app/EuiccGoogle/EuiccGoogle.apk;EXTRACT_ONLY;FILEGROUP=EuiccGoogle_apk
 
 # Fingerprint
 odm/bin/hw/mifaced
@@ -1718,7 +1724,6 @@ odm/vendor/etc/videobox.json
 # Misc
 odm/bin/fidoca
 odm/bin/hw/vendor.qti.hardware.lights.service;DISABLE_DEPS;REQUIRED=android.hardware.light-V2-ndk
-odm/bin/hw/vendor.xiaomi.hardware.mediaeventgatherservice-service
 odm/bin/idmanager
 odm/bin/miguardca
 odm/bin/mlipayd
@@ -1885,7 +1890,6 @@ odm/etc/init/vendor.xiaomi.hardware.aidl.mtd_check-service.rc
 odm/etc/init/vendor.xiaomi.hardware.aidl.mtdservice-service.rc
 odm/etc/init/vendor.xiaomi.hardware.aidl.tidaservice-service.rc
 odm/etc/init/vendor.xiaomi.hardware.idmanager.rc
-odm/etc/init/vendor.xiaomi.hardware.mediaeventgatherservice.rc
 odm/etc/init/vendor.xiaomi.hardware.mfidoca-service.rc
 odm/etc/init/vendor.xiaomi.hardware.miguardca.rc
 odm/etc/init/vendor.xiaomi.hardware.mikeybag.rc
@@ -2027,7 +2031,6 @@ odm/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.aidl.intentaware-service.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.aidlbgservice-service.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.idmanager.xml
-odm/etc/vintf/manifest/vendor.xiaomi.hardware.mediaeventgatherservice.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.miguardca.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.mikeybag.xml
 odm/etc/vintf/manifest/vendor.xiaomi.hardware.postprocservice-service.xml

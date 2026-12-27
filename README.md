@@ -24,6 +24,13 @@
 | Front Camera            | 50 MP, f/2.2, 21mm (wide), AF                                              |
 | Release Date            | September 2025 (China)                                                     |
 
+## Source firmware
+
+The proprietary files are sourced from the official Xiaomi EEA fastboot ROM
+**HyperOS OS4.0.4.0.XPCEUXM** (Android 17, 2026-12-03; SHA256
+`fda5be342d4093515f952fba9f3a8137838462695e12af9ab702b4af2c248dad`).
+Install matching stock firmware on the phone before testing a build from these files.
+
 ## Building LineageOS
 
 Clone the device manifest into `.repo/local_manifests`:
