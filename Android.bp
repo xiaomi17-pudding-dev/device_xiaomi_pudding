@@ -4,10 +4,7 @@
 //
 
 soong_namespace {
-    imports: [
-        "device/xiaomi/sm8850-common",
-        "vendor/xiaomi/pudding",
-    ],
+    imports: ["vendor/xiaomi/pudding"],
 }
 
 // Google's eSIM manager (LPA) from the stock firmware. It needs Google apps, so only
