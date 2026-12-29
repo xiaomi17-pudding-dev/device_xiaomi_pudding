@@ -113,10 +113,6 @@
     <bool name="config_screen_off_udfps_enabled">true</bool>
     <string name="config_dozeUdfpsLongPressSensorType" translatable="false">org.lineageos.sensor.udfps</string>
 
-    <!-- Lift to wake: shows the "Lift to check phone" setting; XiaomiParts wakes the device
-         from the Xiaomi pickup sensor, which SystemUI's doze triggers cannot use -->
-    <bool name="config_dozePulsePickup">true</bool>
-
     <!-- Stock enables automatic brightness (FrameworksResCommon_Sys.apk) -->
     <bool name="config_automatic_brightness_available">true</bool>
 
@@ -406,16 +402,6 @@
     <dimen name="rounded_corner_radius_top">190px</dimen>
     <dimen name="status_bar_height_default">150px</dimen>
     <dimen name="status_bar_height_portrait">150px</dimen>
-    <!-- Xiaomi colour modes (COLOR_MODE_VENDOR range); XiaomiParts applies them through the
-         stock displayfeature service -->
-    <integer-array name="config_availableColorModes">
-        <item>258</item> <!-- vivid -->
-        <item>256</item> <!-- saturated -->
-        <item>257</item> <!-- standard -->
-        <item>269</item> <!-- original -->
-        <item>268</item> <!-- P3 -->
-        <item>267</item> <!-- sRGB -->
-    </integer-array>
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -37 V 150 H 37 V 0 H 0 Z</string>
 
     <!-- From stock FrameworksResCommon_Sys.apk (Qualcomm, product; HyperOS OS3.0.335.0.XPCEUXM): radio,
