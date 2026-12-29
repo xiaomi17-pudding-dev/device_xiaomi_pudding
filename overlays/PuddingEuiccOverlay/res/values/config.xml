@@ -20,9 +20,13 @@
              nr5gc : nr5gcSupportedRelease
              eutran5gc : eutran5gcSupportedRelease
     -->
+    <!-- From stock AospFrameworkTelephonyResOverlay.apk (HyperOS OS4.0.4.0.XPCEUXM) -->
     <string-array name="config_telephonyEuiccDeviceCapabilities">
-        <item>gsm,8</item>
+        <item>gsm,9</item>
         <item>utran,9</item>
         <item>eutran,15</item>
+        <item>nrepc,16</item>
+        <item>nr5gc,16</item>
+        <item>eutran5gc,16</item>
     </string-array>
 </resources>
